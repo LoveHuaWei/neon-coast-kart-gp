@@ -1,5 +1,11 @@
 # Neon Coast Kart GP
 
+![make.fun bounty](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
+![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/LoveHuaWei/neon-coast-kart-gp/rank.svg)
+![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/LoveHuaWei/neon-coast-kart-gp/reward.svg)
+
+[Make the best kart racer game on make.fun](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+
 A complete, original pseudo-3D kart racer that runs offline in a desktop
 browser from static files — no build step, no network requests, no libraries.
 
